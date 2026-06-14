@@ -1,0 +1,72 @@
+[
+  {
+    "category": "Images",
+    "links": [
+      { "name": "NicePNG", "url": "https://www.nicepng.com/", "description": "Large collection of transparent PNG images for your projects." },
+      { "name": "VHV.rs", "url": "https://www.vhv.rs/", "description": "High-quality transparent PNG images and cliparts." },
+      { "name": "Freepik", "url": "https://www.freepik.com/", "description": "Millions of free graphic resources including photos, vectors, and PSD." },
+      { "name": "Pngtree", "url": "https://pngtree.com/", "description": "Millions of PNG images, backgrounds, and vectors for free download." },
+      { "name": "Flaticon", "url": "https://www.flaticon.com/", "description": "The largest database of free icons in PNG, SVG, EPS, PSD and Base 64 formats." }
+    ]
+  },
+  {
+    "category": "Icons",
+    "links": [
+      { "name": "Feather Icons", "url": "https://feathericons.com/", "description": "Simply beautiful open source icons." },
+      { "name": "IcoMoon", "url": "https://icomoon.io/", "description": "Custom icon fonts and SVG sprite generator." },
+      { "name": "Ionicons", "url": "https://ionic.io/ionicons", "description": "Premium open source icons for use in web, iOS, Android, and desktop apps." },
+      { "name": "Iconmonstr", "url": "https://iconmonstr.com/", "description": "Discover 4500+ free icons in 316 collections." },
+      { "name": "React Icons", "url": "https://react-icons.github.io/", "description": "Include popular icons in your React projects easily." },
+      { "name": "EmojiDB", "url": "https://emojidb.org/", "description": "Search engine for emojis with meanings and copy-paste functionality." }
+    ]
+  },
+  {
+    "category": "Illustrations",
+    "links": [
+      { "name": "Open Doodles", "url": "https://www.opendoodles.com/", "description": "A free set of open-source illustrations." },
+      { "name": "unDraw", "url": "https://undraw.co/", "description": "Open-source illustrations for every project you can imagine." }
+    ]
+  },
+  {
+    "category": "JS Libraries",
+    "links": [
+      { "name": "Anime.js", "url": "https://animejs.com/", "description": "Lightweight JavaScript animation library with a simple API." },
+      { "name": "Framer Motion", "url": "https://www.framer.com/", "description": "A production-ready motion library for React." },
+      { "name": "Hover.css", "url": "https://ianlunn.github.io/Hover/", "description": "A collection of CSS3 powered hover effects." }
+    ]
+  },
+  {
+    "category": "Design/Templates",
+    "links": [
+      { "name": "Cruip", "url": "https://cruip.com/", "description": "Beautifully designed HTML, React, and Vue templates." },
+      { "name": "CSSmatic", "url": "https://cssmatic.com", "description": "The ultimate CSS tools for web designers." },
+      { "name": "Generate CSS", "url": "http://www.generatecss.com/", "description": "Online CSS generator for various properties." },
+      { "name": "Free Frontend", "url": "https://freefrontend.com/", "description": "Hand-picked HTML, CSS and JavaScript code examples." }
+    ]
+  },
+  {
+    "category": "UI Designs",
+    "links": [
+      { "name": "One Page Love", "url": "http://onepagelove.com/", "description": "The ultimate showcase of beautiful One Page websites." },
+      { "name": "Dribbble", "url": "https://dribbble.com/", "description": "The world’s leading community for creatives to share, grow, and get hired." },
+      { "name": "UpLabs", "url": "http://uplabs.com/", "description": "A marketplace for designers and developers to find and sell design resources." }
+    ]
+  },
+  {
+    "category": "Others",
+    "links": [
+      { "name": "Carbon", "url": "https://carbon.now.sh/", "description": "Create and share beautiful images of your source code." },
+      { "name": "Mixkit", "url": "https://mixkit.co/", "description": "Free assets for your next video project." },
+      { "name": "Image Color Picker", "url": "https://imagecolorpicker.com/", "description": "Get the color from any image online." }
+    ]
+  },
+  {
+    "category": "Website Builders",
+    "links": [
+      { "name": "Lovable", "url": "https://lovable.dev/", "description": "Build apps at the speed of thought." },
+      { "name": "Cursor", "url": "https://cursor.com/", "description": "The AI Code Editor." },
+      { "name": "Antigravity IDE", "url": "https://antigravityide.org/", "description": "Modern IDE for high-performance development." },
+      { "name": "Replit", "url": "https://replit.com/", "description": "The collaborative browser-based IDE." }
+    ]
+  }
+]
