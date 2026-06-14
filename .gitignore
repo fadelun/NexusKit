@@ -20,6 +20,7 @@ pnpm-debug.log*
 .env.production
 links.md
 Gemini.md
+PRD.md
 
 
 # macOS-specific files
