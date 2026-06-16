@@ -76,7 +76,7 @@ export default function LinkExplorer({ categories }: LinkExplorerProps) {
         <div className="relative">
           <button
             onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-            className="flex items-center justify-between w-full sm:w-64 px-4 py-2.5 bg-muted/20 border border-muted rounded-xl hover:bg-muted/30 transition-all text-sm font-semibold group"
+            className="flex items-center justify-between w-full sm:w-64 px-4 py-2.5 bg-muted/20 border border-muted rounded-xl hover:bg-muted/30 transition-all text-sm font-medium group"
           >
             <div className="flex items-center gap-2">
               <Filter className="h-4 w-4 text-primary" />
@@ -98,7 +98,7 @@ export default function LinkExplorer({ categories }: LinkExplorerProps) {
                     }}
                     className={`flex items-center w-full px-4 py-2.5 text-sm text-left transition-colors ${
                       selectedCategory === cat 
-                        ? 'bg-primary text-primary-foreground font-bold' 
+                        ? 'bg-primary text-primary-foreground font-medium' 
                         : 'hover:bg-muted/30 text-foreground'
                     }`}
                   >
@@ -126,10 +126,10 @@ export default function LinkExplorer({ categories }: LinkExplorerProps) {
                 <CardHeader className="flex flex-row items-center justify-between pb-3">
                   <div className="space-y-1.5 pr-4">
                     <div className="flex items-center gap-3">
-                      <CardTitle className="text-xl font-black group-hover:text-primary transition-colors">
+                      <CardTitle className="text-xl font-semibold group-hover:text-primary transition-colors">
                         {link.name}
                       </CardTitle>
-                      <Badge variant="muted" className="text-[9px] uppercase font-black px-1.5 py-0 bg-muted/30 text-muted-foreground border-none">
+                      <Badge variant="muted" className="text-[9px] uppercase font-medium px-1.5 py-0 bg-muted/30 text-muted-foreground border-none">
                         {category}
                       </Badge>
                     </div>
